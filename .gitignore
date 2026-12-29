@@ -1,0 +1,23 @@
+*.iml
+.gradle
+/local.properties
+/.idea/
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+
+.kotlin/
+native/target/
+app/src/main/assets/*.tzf
+app/src/main/assets/*.onnx
+
+# Intermediate specifications and plans, kept only on this computer
+.superpowers/
+docs/superpowers/
+
+# Signing keys
+*.jks
+*.keystore

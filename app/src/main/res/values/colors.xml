@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Shown before Compose draws. Same as the background in Theme.kt. -->
+    <color name="window_background">#F3F4F2</color>
+    <color name="icon_background">#15171A</color>
+</resources>

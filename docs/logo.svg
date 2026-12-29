@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="18 18 72 72" role="img" aria-label="Crack My Speech Up">
+  <!-- Same shapes and colors as the app icon: ic_launcher_foreground.xml on icon_background. -->
+  <rect x="18" y="18" width="72" height="72" rx="18" fill="#15171A"/>
+  <g transform="translate(30 30) scale(0.48)" fill="#FF5A1F">
+    <path d="M55.8 2.35 L44.4 27 L60.0 38 L34.4 57 L54.0 67 L41.6 98 L9 98 Q2 98 2 91 L2 50 A48 48 0 0 1 55.8 2.35 Z"/>
+    <path d="M64.2 4.15 L51.6 27 L66.0 38 L39.6 57 L58.0 67 L44.4 97.67 A48 48 0 0 0 64.2 4.15 Z"/>
+  </g>
+</svg>
